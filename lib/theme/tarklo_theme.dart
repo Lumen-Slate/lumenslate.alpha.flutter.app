@@ -6,10 +6,12 @@
 //
 //   cobalt   – the student's pen and the one action colour
 //   coral    – the teacher's pen (feedback, marks, attention)
-//   marigold – the AI voice: Zuro (teacher) and Pilo (student)
+//   folio    – Folio, the teacher's AI (same values as cobalt)
+//   marigold – Doodle, the student's AI, and the AI spark both share
 //   mint     – the tick (done, present, correct)
 //
-// Bright pens (coral, marigold, mint) are FILLS with dark `on…` text on top.
+// Bright pens (coral, marigold, mint) are FILLS with dark `on…` text on top;
+// Folio, like cobalt, takes white `onFolio` text by day.
 // For text or thin marks on paper use their `…Ink` versions.
 
 import 'package:google_fonts/google_fonts.dart';
@@ -40,6 +42,11 @@ class TarkloColors extends ThemeExtension<TarkloColors> {
     required this.marigoldInk,
     required this.onMarigold,
     required this.onMarigoldMuted,
+    required this.folio,
+    required this.folioSoft,
+    required this.folioInk,
+    required this.onFolio,
+    required this.onFolioMuted,
     required this.mint,
     required this.mintInk,
     required this.mintSoft,
@@ -52,6 +59,7 @@ class TarkloColors extends ThemeExtension<TarkloColors> {
   final Color cobalt, cobaltStrong, cobaltSoft, onCobalt;
   final Color coral, coralInk, coralSoft, onCoral;
   final Color marigold, marigoldSoft, marigoldInk, onMarigold, onMarigoldMuted;
+  final Color folio, folioSoft, folioInk, onFolio, onFolioMuted;
   final Color mint, mintInk, mintSoft, onMint;
   final Color danger, dangerSoft;
 
@@ -79,6 +87,11 @@ class TarkloColors extends ThemeExtension<TarkloColors> {
     marigoldInk: Tk.marigoldInk,
     onMarigold: Tk.onMarigold,
     onMarigoldMuted: Tk.onMarigoldMuted,
+    folio: Tk.folio,
+    folioSoft: Tk.folioSoft,
+    folioInk: Tk.folioInk,
+    onFolio: Tk.onFolio,
+    onFolioMuted: Tk.onFolioMuted,
     mint: Tk.mint,
     mintInk: Tk.mintInk,
     mintSoft: Tk.mintSoft,
@@ -109,6 +122,11 @@ class TarkloColors extends ThemeExtension<TarkloColors> {
     marigoldInk: Color(0xFFFFD27A),
     onMarigold: Color(0xFF14131A),
     onMarigoldMuted: Color(0xFF4D3A0C),
+    folio: Color(0xFF7FA2FF),
+    folioSoft: Color(0xFF232E52),
+    folioInk: Color(0xFFA3BDFF),
+    onFolio: Color(0xFF14131A),
+    onFolioMuted: Color(0xFF1E2B55),
     mint: Color(0xFF4AD6A2),
     mintInk: Color(0xFF5FE0B0),
     mintSoft: Color(0xFF163A2E),
@@ -145,6 +163,11 @@ class TarkloColors extends ThemeExtension<TarkloColors> {
       marigoldInk: l(marigoldInk, other.marigoldInk),
       onMarigold: l(onMarigold, other.onMarigold),
       onMarigoldMuted: l(onMarigoldMuted, other.onMarigoldMuted),
+      folio: l(folio, other.folio),
+      folioSoft: l(folioSoft, other.folioSoft),
+      folioInk: l(folioInk, other.folioInk),
+      onFolio: l(onFolio, other.onFolio),
+      onFolioMuted: l(onFolioMuted, other.onFolioMuted),
       mint: l(mint, other.mint),
       mintInk: l(mintInk, other.mintInk),
       mintSoft: l(mintSoft, other.mintSoft),
@@ -180,6 +203,11 @@ abstract final class Tk {
   static const marigoldInk = Color(0xFF8A5A00);
   static const onMarigold = Color(0xFF1D2033);
   static const onMarigoldMuted = Color(0xFF5C4400);
+  static const folio = Color(0xFF2459E8);
+  static const folioSoft = Color(0xFFE5EDFF);
+  static const folioInk = Color(0xFF1A47C4);
+  static const onFolio = Color(0xFFFFFFFF);
+  static const onFolioMuted = Color(0xFFDCE6FF);
   static const mint = Color(0xFF22C08A);
   static const mintInk = Color(0xFF0A7350);
   static const mintSoft = Color(0xFFDDF6EC);
